@@ -1,0 +1,31 @@
+# VS Code
+.vscode/
+
+# Ambientes virtuais
+venv/
+.env/
+__pycache__/
+
+# Arquivos temporários
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebooks Checkpoints
+.ipynb_checkpoints
+
+# Streamlit cache
+.streamlit/
+
+# Arquivos grandes ou não versionáveis
+*.csv
+*.xlsx
